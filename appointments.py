@@ -1,7 +1,7 @@
 # appointments.py - Appointment Scheduling Feature  
 
 class Appointment:  
-    def __init__(self, patient_name, doctor_name, date, time, city, state):  
+    def __init__(self, patient_name, doctor_name, date, time, location): 
         self.patient_name = patient_name  
         self.doctor_name = doctor_name  
         self.date = date  
